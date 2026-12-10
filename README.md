@@ -1,5 +1,5 @@
 ## Xiaoqin Cheng
-Eye and physiological data — gaze, pupil dilation, microsaccades.
+Detection and analysis code for eye tracking and psychophysics
 
 I implement detection and analysis from the published methods rather than wiring up a toolbox, which is mostly why I know where they break. Every repository here has a demonstration that runs on synthetic data, so you can see what the code does without downloading anything first.
 
