@@ -1,4 +1,5 @@
-## Eye and physiological data — gaze, pupil dilation, microsaccades.
+## Xiaoqin Cheng
+Eye and physiological data — gaze, pupil dilation, microsaccades.
 
 I implement detection and analysis from the published methods rather than wiring up a toolbox, which is mostly why I know where they break. Every repository here has a demonstration that runs on synthetic data, so you can see what the code does without downloading anything first.
 
