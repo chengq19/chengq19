@@ -1,4 +1,12 @@
-## Hi there 👋
+## Eye and physiological data — gaze, pupil dilation, microsaccades.
+
+I implement detection and analysis from the published methods rather than wiring up a toolbox, which is mostly why I know where they break. Every repository here has a demonstration that runs on synthetic data, so you can see what the code does without downloading anything first.
+
+These are selected pieces. Much of my work is on time-series and signal data — EEG, fMRI, motion capture, force — filtering, artifact handling, frequency-domain analysis, classification. Most of that code sits with unpublished projects or with collaborators and isn't mine to post.
+
+Mostly MATLAB here, which is what neuroscience largely runs on. I work in Python and R as well.
+
+Eleven years of psychophysics and neuroscience research in Singapore, Hong Kong and Austria. Currently based in Innsbruck.
 
 <!--
 **chengq19/chengq19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
